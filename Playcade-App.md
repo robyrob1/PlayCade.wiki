@@ -3,10 +3,6 @@
 What is the app we are building?
 Playcade is a full-stack gaming platform built with React, Redux, and Express. It’s designed for gamers to play browser-based games, track scores, review titles, and manage their gaming profiles. The site will feature a Game Library where users can explore and play games, leave Reviews, compete on Leaderboards, and customize their User Profiles.
 
-Group Members: [List your team here]
-Git repo: [your repo link]
-Render site: [your render link]
-
 App Checklist
  Features list
 
@@ -30,6 +26,7 @@ Development: npm, Git/GitHub
 
  Features Needed
 User Profiles (Full CRUD)
+
 Create: Users can register and set up a gamer profile with avatar, bio, and favorite games.
 
 Read: Anyone can view profiles, including game history and scores.
@@ -76,5 +73,5 @@ Designing wireframes
 
 Writing user stories
 
-Planning Redux state shape
+
 
