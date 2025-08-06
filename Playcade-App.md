@@ -78,15 +78,3 @@ Writing user stories
 
 Planning Redux state shape
 
-Once these are done, we’ll move on to coding, integrating the CRUD features, and updating this wiki as we go.
-
-If you want, I can also make you:
-
-DB schema diagram for these 4 features
-
-Frontend & backend API route tables
-
-Redux state shape
-so it’s a complete project plan.
-
-Do you want me to go ahead and make those now? That would fully mirror what your Kickstarter wiki had.
