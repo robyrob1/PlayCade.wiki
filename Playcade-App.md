@@ -22,13 +22,13 @@ App Checklist
 
  Redux State Shape
 
-🛠 Tech Used
+ Tech Used
 Backend: Express, Sequelize (PostgreSQL)
 Frontend: React, Redux, Vite
 Deployment: Render
 Development: npm, Git/GitHub
 
-🎯 Features Needed
+ Features Needed
 User Profiles (Full CRUD)
 Create: Users can register and set up a gamer profile with avatar, bio, and favorite games.
 
