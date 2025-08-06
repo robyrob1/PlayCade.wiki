@@ -7,7 +7,7 @@ Group Members: [List your team here]
 Git repo: [your repo link]
 Render site: [your render link]
 
-✅ App Checklist
+App Checklist
  Features list
 
  DB Schema
@@ -65,7 +65,7 @@ Update: Users can update their scores if they improve them.
 
 Delete: Users (or admins) can remove score entries.
 
-📅 Plan for the Week
+ Plan for the Week
 The plan is to complete all design documents for approval by the end of the week. This includes:
 
 Finalizing routes (frontend/backend)
