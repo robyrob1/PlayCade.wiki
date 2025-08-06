@@ -1,5 +1,5 @@
 
-🎮 Playcade App
+ Playcade App
 What is the app we are building?
 Playcade is a full-stack gaming platform built with React, Redux, and Express. It’s designed for gamers to play browser-based games, track scores, review titles, and manage their gaming profiles. The site will feature a Game Library where users can explore and play games, leave Reviews, compete on Leaderboards, and customize their User Profiles.
 
